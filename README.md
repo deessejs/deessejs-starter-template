@@ -1,6 +1,6 @@
 # DeesseJS Starter Template
 
-A minimal DeesseJS application built as a pnpm and Turborepo monorepo. The starter includes the framework runtime, PostgreSQL and Better Auth baseline, a small Next.js app, and a shared shadcn/ui package. It intentionally registers no feature plugins.
+A minimal DeesseJS application built as a pnpm and Turborepo monorepo. The starter includes the framework runtime, PostgreSQL and Better Auth baseline, a small Next.js app, TanStack Form for client-side forms, and a shared shadcn/ui package. It intentionally registers no feature plugins.
 
 ## Workspace
 
@@ -9,7 +9,7 @@ A minimal DeesseJS application built as a pnpm and Turborepo monorepo. The start
 - `packages/database` — PostgreSQL/Drizzle client, generated Deesse and Better Auth schemas, and explicit migration workflow.
 - `packages/ui` — shared shadcn/ui components and styles.
 
-The web app keeps frontend routes in `(frontend)` and Deesse endpoints in `(deesse)`. There are no Blog or Admin pages and no feature plugins are enabled by default.
+The web app keeps frontend routes in `(frontend)` and Deesse endpoints in `(deesse)`. The sign-in form at `apps/web/src/components/login-form.tsx` demonstrates TanStack Form field state, blur validation, submission state, and authentication errors. There are no Blog or Admin pages and no feature plugins are enabled by default.
 
 ## Requirements
 
