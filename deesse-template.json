@@ -1,0 +1,16 @@
+{
+  "$schema": "https://app.deessejs.com/schema/template/v1.json",
+  "formatVersion": 1,
+  "name": "deessejs-starter-template",
+  "title": "DeesseJS Starter Template",
+  "description": "A full-stack DeesseJS starter with a Next.js web app, shared UI package, and database setup.",
+  "type": "template:starter",
+  "version": "1.0.0",
+  "excludes": [
+    "deesse-template.json",
+    ".git/**",
+    "node_modules/**",
+    ".next/**",
+    ".turbo/**"
+  ]
+}
