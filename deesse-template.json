@@ -6,11 +6,5 @@
   "description": "A full-stack DeesseJS starter with a Next.js web app, shared UI package, and database setup.",
   "type": "template:starter",
   "version": "1.0.0",
-  "excludes": [
-    "deesse-template.json",
-    ".git/**",
-    "node_modules/**",
-    ".next/**",
-    ".turbo/**"
-  ]
+  "excludes": ["deesse-template.json", ".git/**", "node_modules/**", ".next/**", ".turbo/**"]
 }
