@@ -3,8 +3,6 @@ import { redirect } from "next/navigation"
 import { deesse } from "@workspace/deessejs"
 import { LoginForm } from "@/components/login-form"
 
-export const dynamic = "force-dynamic"
-
 export default async function LoginPage() {
   const session = await deesse.auth.api.getSession({ headers: await headers() })
   if (session) redirect("/home")

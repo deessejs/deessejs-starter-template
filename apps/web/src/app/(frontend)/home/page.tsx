@@ -3,8 +3,6 @@ import { redirect } from "next/navigation"
 import { deesse } from "@workspace/deessejs"
 import { siteName } from "@/lib/site"
 
-export const dynamic = "force-dynamic"
-
 export default async function HomeDashboard() {
   const session = await deesse.auth.api.getSession({ headers: await headers() })
   if (!session) redirect("/login")
