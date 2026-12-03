@@ -17,6 +17,17 @@ The web app keeps frontend routes in `(frontend)` and Deesse endpoints in `(dees
 - pnpm 10.26.1
 - PostgreSQL
 
+## Use this repository as a template
+
+The root `deesse-template.json` selects the repository files included by the DeesseJS initializer. Check the descriptor before creating a project, then initialize it into a new directory:
+
+```bash
+pnpm dlx @deessejs/cli template info https://github.com/deessejs/deessejs-starter-template
+pnpm dlx @deessejs/cli template init https://github.com/deessejs/deessejs-starter-template --dir ../my-deessejs-app --pm pnpm
+```
+
+The initializer reads the descriptor from the repository root, selects matching files, and installs dependencies in the destination. Use `--no-install` to create the project without installing dependencies. Initialization does not create a PostgreSQL database or apply migrations; follow the setup steps below for those tasks.
+
 ## Setup
 
 ```bash
